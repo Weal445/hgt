@@ -1,0 +1,84 @@
+{
+  "item": {
+    "id": "cc.kealnb.turtlesoup",
+    "restype": "quick_app",
+    "name": "恐怖海龟汤",
+    "description": "恐怖海龟汤｜戴在腕上的悬疑推理游戏\n一个反常的场景，背后藏着怎样的真相？\n\n《恐怖海龟汤》是一款为小米手环和红米手表设计的情境推理快应用\n收录 400 道谜题，涵盖恐怖、悬疑、反转与单人推理四个篇章\n\n每道谜题从一段看似不合常理的「汤面」开始\n你可以先独立推理 遇到瓶颈时逐步查看线索和提示 最后揭晓「汤底」 看看哪些细节被忽略，又有哪些假设误导了你 也可以和朋友一起玩 一人出题，其他人提问 在一次次追问中还原事情的经过\n\n可按篇章浏览、分页选题 一个人等车时可以解一题 朋友聚会时也能随手开一局",
+    "preview": [
+      "media/15102.png",
+      "media/15099.png",
+      "media/15103.png",
+      "media/15097.png",
+      "media/15096.png",
+      "media/15098.png"
+    ],
+    "icon": "media/15117.png",
+    "cover": "media/15100.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-方屏款.rpk",
+      "versionCode": 9
+    },
+    "xmrw5xring": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-方屏款.rpk",
+      "versionCode": 9
+    },
+    "xmrw6": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-方屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb9p": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-方屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb10p": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-方屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb10": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-胶囊屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb10nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-胶囊屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb11": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-胶囊屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-胶囊屏款.rpk",
+      "versionCode": 9
+    },
+    "xmb9": {
+      "version": "1.1.4",
+      "file_name": "downloads/恐怖海龟汤-胶囊屏款.rpk",
+      "versionCode": 9
+    }
+  },
+  "ext": {}
+}
